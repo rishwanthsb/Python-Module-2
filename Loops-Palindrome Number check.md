@@ -16,7 +16,18 @@ To write a Python program that checks whether a given number is a **palindrome**
    - Else, print that it is not a palindrome.
 
 ## 🧾 Program
-Add code Here
+
+<img width="437" height="297" alt="image" src="https://github.com/user-attachments/assets/f3c82ba1-0082-4631-b657-c3710f5d264a" />
+
+
+
+
+
 ## Output
 
+<img width="393" height="241" alt="image" src="https://github.com/user-attachments/assets/8caad844-f335-4795-9dd3-66fadad47b51" />
+
+
 ## Result
+
+Thus the code is written and executed successfully
